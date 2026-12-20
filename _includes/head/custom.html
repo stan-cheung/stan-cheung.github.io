@@ -19,4 +19,16 @@
 <link rel="icon" href="/images/favicon.ico"/>
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
+<!-- Site name for Google Search (https://developers.google.com/search/docs/appearance/site-names) -->
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ site.title | jsonify }},
+  "url": {{ site.url | append: "/" | jsonify }}
+}
+</script>
+{% endif %}
+
 <!-- end custom head snippets -->
