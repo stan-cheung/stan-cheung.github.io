@@ -5,7 +5,7 @@ permalink: /
 author_profile: true
 ---
 
-Welcome! I am a PhD candidate at Queen Mary University of London.
+Welcome! I am a PhD candidate in economics at Queen Mary University of London.
 
 My main research interests are in welfare economics and social choice theory. I am also interested in behavioural and experimental economics.
 
