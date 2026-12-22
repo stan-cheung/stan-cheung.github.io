@@ -36,7 +36,6 @@ author_profile: true
 
 ### The Hard Problem and the Tyranny of the Losers
 *with [Marco Mariotti](https://sites.google.com/site/marcomariottiwebsite) and [Roberto Veneziani](https://rveneziani.econ.qmul.ac.uk/)*
-
 *Journal of Economic Theory* 235 (2026), 106204.
 
 <p class="paper-buttons">
@@ -74,7 +73,7 @@ author_profile: true
   background: transparent;
   color: inherit;
   font: inherit;
-  font-size: 0.5em;
+  font-size: 0.7em;
   line-height: 1.4;
   text-decoration: none;
   vertical-align: middle;
