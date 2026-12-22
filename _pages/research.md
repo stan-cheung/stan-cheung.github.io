@@ -11,6 +11,7 @@ author_profile: true
 
 <p class="paper-buttons">
   <a class="paper-btn" href="#abstract-social-welfare-equilibrium" role="button" aria-expanded="false" aria-controls="abstract-social-welfare-equilibrium">Abstract</a>
+  &nbsp;&nbsp;&nbsp;
   <a class="paper-btn" href="{{ site.baseurl }}/files/Social_Welfare_Equilibrium.pdf">PDF</a>
 </p>
 
@@ -23,6 +24,7 @@ author_profile: true
 
 <p class="paper-buttons">
   <a class="paper-btn" href="#abstract-liberal-non-interference-under-a-status-quo" role="button" aria-expanded="false" aria-controls="abstract-liberal-non-interference-under-a-status-quo">Abstract</a>
+  &nbsp;&nbsp;&nbsp;
   <a class="paper-btn" href="{{ site.baseurl }}/files/Liberal_Non-Interference_Under_a_Status_Quo.pdf">PDF</a>
 </p>
 
@@ -40,6 +42,7 @@ author_profile: true
 
 <p class="paper-buttons">
   <a class="paper-btn" href="#abstract-the-hard-problem-and-the-tyranny-of-the-losers" role="button" aria-expanded="false" aria-controls="abstract-the-hard-problem-and-the-tyranny-of-the-losers">Abstract</a>
+  &nbsp;&nbsp;&nbsp;
   <a class="paper-btn" href="https://www.sciencedirect.com/science/article/pii/S0022053126000670">PDF</a>
 </p>
 
