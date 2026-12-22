@@ -74,7 +74,7 @@ author_profile: true
   background: transparent;
   color: inherit;
   font: inherit;
-  font-size: 0.7em;
+  font-size: 0.5em;
   line-height: 1.4;
   text-decoration: none;
   vertical-align: middle;
