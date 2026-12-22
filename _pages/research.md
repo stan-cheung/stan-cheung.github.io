@@ -10,7 +10,7 @@ author_profile: true
 ### Social Welfare Equilibrium
 
 <p class="paper-buttons">
-  <button type="button" class="paper-btn" aria-expanded="false" aria-controls="abstract-social-welfare-equilibrium">Abstract</button>
+  <a class="paper-btn" href="#abstract-social-welfare-equilibrium" role="button" aria-expanded="false" aria-controls="abstract-social-welfare-equilibrium">Abstract</a>
   <a class="paper-btn" href="{{ site.baseurl }}/files/Social_Welfare_Equilibrium.pdf">PDF</a>
 </p>
 
@@ -22,7 +22,7 @@ author_profile: true
 *with [Marco Mariotti](https://sites.google.com/site/marcomariottiwebsite) and [Roberto Veneziani](https://rveneziani.econ.qmul.ac.uk/)*
 
 <p class="paper-buttons">
-  <button type="button" class="paper-btn" aria-expanded="false" aria-controls="abstract-liberal-non-interference-under-a-status-quo">Abstract</button>
+  <a class="paper-btn" href="#abstract-liberal-non-interference-under-a-status-quo" role="button" aria-expanded="false" aria-controls="abstract-liberal-non-interference-under-a-status-quo">Abstract</a>
   <a class="paper-btn" href="{{ site.baseurl }}/files/Liberal_Non-Interference_Under_a_Status_Quo.pdf">PDF</a>
 </p>
 
@@ -39,7 +39,7 @@ author_profile: true
 *Journal of Economic Theory* 235 (2026), 106204.
 
 <p class="paper-buttons">
-  <button type="button" class="paper-btn" aria-expanded="false" aria-controls="abstract-the-hard-problem-and-the-tyranny-of-the-losers">Abstract</button>
+  <a class="paper-btn" href="#abstract-the-hard-problem-and-the-tyranny-of-the-losers" role="button" aria-expanded="false" aria-controls="abstract-the-hard-problem-and-the-tyranny-of-the-losers">Abstract</a>
   <a class="paper-btn" href="https://www.sciencedirect.com/science/article/pii/S0022053126000670">PDF</a>
 </p>
 
@@ -55,41 +55,17 @@ author_profile: true
 *with [Martín Serramo](https://economics.stanford.edu/people/martin-serramo)*
 
 <p class="paper-buttons">
-  <button type="button" class="paper-btn" aria-expanded="false" aria-controls="abstract-sour-grapes-preferences">Abstract</button>
+  <a class="paper-btn" href="#abstract-sour-grapes-preferences" role="button" aria-expanded="false" aria-controls="abstract-sour-grapes-preferences">Abstract</a>
 </p>
 
 <div id="abstract-sour-grapes-preferences" markdown="1" hidden>
 **Abstract:** An individual has *sour grapes preferences* when their utility for an outcome decreases as the probability of getting that outcome decreases. Sour grapes preferences can arise in a range of contexts such as aspiration failures, matching markets, and political activism. However, standard revealed preference techniques are unable to separately identify utilities for outcomes when they depend on the probabilities of those outcomes. This paper proposes a method to identify, as well as measure, sour grapes preferences using standard choice data when there are benchmark outcomes whose utilities do not depend on their probabilities. We also propose a test for whether any given outcome is a benchmark outcome. We illustrate this method in a laboratory experiment.
 </div>
 
-<style>
-.page__content .paper-btn {
-  display: inline-block;
-  box-sizing: border-box;
-  margin: 0 0.4em 0 0;
-  padding: 0.4em 1em;
-  border: 1px solid currentColor;
-  border-radius: 4px;
-  background: transparent;
-  color: inherit;
-  font: inherit;
-  font-size: 0.7em;
-  line-height: 1.4;
-  text-decoration: none;
-  vertical-align: middle;
-  cursor: pointer;
-}
-.page__content .paper-btn:hover,
-.page__content .paper-btn[aria-expanded="true"] {
-  background: rgba(128, 128, 128, 0.18);
-  color: inherit;
-  text-decoration: none;
-}
-</style>
-
 <script>
-document.querySelectorAll('button.paper-btn').forEach(function (button) {
-  button.addEventListener('click', function () {
+document.querySelectorAll('.paper-btn[aria-controls]').forEach(function (button) {
+  button.addEventListener('click', function (event) {
+    event.preventDefault();
     var box = document.getElementById(button.getAttribute('aria-controls'));
     box.hidden = !box.hidden;
     button.setAttribute('aria-expanded', String(!box.hidden));
